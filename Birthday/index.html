@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>heyy lover OS v1.0 ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#050505;
+color:white;
+overflow-x:hidden;
+min-height:100vh;
+}
+
+/* Animated Hearts */
+.hearts{
+position:fixed;
+width:100%;
+height:100%;
+overflow:hidden;
+z-index:-1;
+}
+
+.heart{
+position:absolute;
+color:rgba(255,100,150,0.2);
+animation:float 12s linear infinite;
+font-size:20px;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh);
+opacity:0;
+}
+10%{
+opacity:1;
+}
+100%{
+transform:translateY(-100px);
+opacity:0;
+}
+}
+
+.container{
+width:92%;
+max-width:900px;
+margin:auto;
+padding:20px;
+}
+
+.hero{
+text-align:center;
+padding:80px 0;
+}
+
+.hero h1{
+font-size:2.5rem;
+margin-bottom:10px;
+}
+
+.hero p{
+opacity:0.85;
+margin:8px 0;
+}
+
+.btn{
+margin-top:20px;
+padding:14px 22px;
+border:none;
+border-radius:15px;
+background:#ff4f81;
+color:white;
+font-size:1rem;
+cursor:pointer;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+.card{
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(15px);
+border:1px solid rgba(255,255,255,0.15);
+padding:25px;
+margin:25px 0;
+border-radius:25px;
+box-shadow:0 8px 32px rgba(0,0,0,0.3);
+}
+
+.card h2{
+margin-bottom:15px;
+}
+
+.result{
+margin-top:15px;
+font-size:1.4rem;
+font-weight:bold;
+color:#ff7aa2;
+transition:.3s;
+}
+
+.pop{
+animation:pop .4s;
+}
+
+@keyframes pop{
+0%{transform:scale(0.8);}
+50%{transform:scale(1.2);}
+100%{transform:scale(1);}
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:15px;
+}
+
+.photo{
+height:170px;
+border-radius:20px;
+background:rgba(255,255,255,0.08);
+display:flex;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+text-align:center;
+padding:10px;
+}
+
+.placeholder{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.stats p{
+margin:10px 0;
+}
+
+.letter{
+font-size:1.1rem;
+line-height:1.8;
+text-align:center;
+}
+
+footer{
+text-align:center;
+padding:50px 0;
+opacity:0.7;
+}
+
+.secret-heart{
+position:fixed;
+bottom:20px;
+right:20px;
+font-size:14px;
+opacity:0.3;
+cursor:pointer;
+}
+
+.achievement{
+display:none;
+margin-top:15px;
+padding:15px;
+background:#ff4f81;
+border-radius:15px;
+text-align:center;
+}
+
+.confetti{
+position:fixed;
+width:10px;
+height:10px;
+top:-10px;
+animation:fall 3s linear forwards;
+}
+
+@keyframes fall{
+to{
+transform:translateY(110vh) rotate(720deg);
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="hearts"></div>
+
+<div class="container">
+
+<section class="hero">
+<h1>🎉 Happiee Bdaaayyy !!!!</h1>
+
+<p>Welcome to Lover OS v1.0</p>
+
+<p>Status: Fuckinggg completely obsessed ❤️</p>
+<p>Distance: Annoyingly far away 🌍😭</p>
+<p>Connection: Strong enough to cause butterflies 🦋❤️</p>
+<p>Battery: Charged by your shirtless calls😌🔋</p>
+<p> Give me a kiss💋🍒 and go down🍑 ,</p>
+
+<a href="#love-meter">
+<button class="btn">Not there naughtyy, hereee!!! </button>
+</a>
+</section>
+
+<section id="love-meter" class="card">
+<h2>🥇 Obsession Meter</h2>
+
+<button class="btn" onclick="loveMeter()">
+Calculate how craazyyy i'm about youuu
+</button>
+
+<div id="loveResult" class="result"></div>
+</section>
+
+<section class="card">
+<h2> Open if you're cute😘 </h2>
+
+<button class="btn" onclick="openGift()">
+Touch me🫦
+</button>
+
+<div id="giftMessage" style="margin-top:15px;"></div>
+</section>
+
+<section class="card">
+<h2>Sneak Peeekkkk🫣🙂‍↕️ </h2>
+
+<div class="gallery">
+
+<div class="photo">
+<img src="4.jpeg" alt="Memory 1"
+style="width:100%;height:120px;object-fit:cover;border-radius:15px;">
+<p>First meet😚</p>
+</div>
+
+<div class="photo">
+<img src="2.jpeg" alt="Memory 2"
+style="width:100%;height:120px;object-fit:cover;border-radius:15px;">
+<p>My Favourite❤️</p>
+</div>
+
+<div class="photo">
+<img src="9.jpeg" alt="Memory 3"
+style="width:100%;height:120px;object-fit:cover;border-radius:15px;">
+<p>First Moviee🫠</p>
+</div>
+
+<div class="photo">
+<img src="14.jpeg" alt="Memory 4"
+style="width:100%;height:120px;object-fit:cover;border-radius:15px;">
+<p>Your Favourite🥰 </p>
+</div>
+
+<div class="photo">
+<img src="3.jpeg" alt="Memory 4"
+style="width:100%;height:120px;object-fit:cover;border-radius:15px;">
+<p>Remember..😌 </p>
+</div>
+
+<div class="photo">
+<img src="12.jpeg" alt="Memory 4"
+style="width:100%;height:120px;object-fit:cover;border-radius:15px;">
+<p>Funny u🤪</p>
+</div>
+
+</div>
+</section>
+
+<section class="card stats">
+<h2> Acheivements </h2>
+
+<p>Times you've made me smile: 1,000,000+</p>
+<p>Times you've distracted me: 99,9999,999999,999+<p>
+<p>Times I've stared at your photos: Countlesss<p>
+<p>Times I've missed you: Loading...</p>
+<p>Best boyfriend ranking: #1 😚</p>
+<p>Ability to make me blush: Dangerous🥵<p>
+<p>Arguments won: Never had an argument yet, but belive me i'm gonna win 🙃, I'm gonna flashh🍒</p>
+<p>Cuteness level: Illegal</p>
+</section>
+
+<section class="card">
+<h2>🔮 Future Predictor</h2>
+
+<button class="btn" onclick="predictFuture()">
+Ne pettu , Our Future 
+</button>
+
+<div id="futureResult" class="result"></div>
+</section>
+
+<section class="card">
+<h2>💌 Birthday Letter</h2>
+
+<div class="letter">
+
+Happy Birthday, ente eda ❤️
+
+You have no idea how much i love you ente eda, you are my everythingg kutta. This past five months have been the best and happiest days of my life. I love how much you care for me, how you treat others, respect my decisions, the efforts you put to make me happy, how you call me cute and pretty every 10 mins...eventhough I'll say like "naalpamaraadi ittenteya", I hope you know i secretly enjoy it 😗. I love to see your expression illatha after i answer my potta questions like "Ithilum bhedam enne angg kollunne aarnu "🤣. You are soo cute eda, i literally crave for you every single day you are not with me, I really miss youu 😭💛......you are perfect eda, cute, amaaaaazingggg in bed 😉🥵...waiting for the next meet to spend some time with you.. Love youu so soo soo much, be with me till i die..kettippidich ummaaaa 💋
+
+
+Love,
+Agnes
+
+</div>
+</section>
+
+<div class="secret-heart" onclick="unlockAchievement()">
+❤️
+</div>
+
+<div id="achievement" class="achievement">
+🏆 Achievements Unlocked!<br>
+Perfect Kisser Award ❤️
+Causer of Excessive Blushing 🥵
+Professional Butterfly Generator 🦋
+Most Lovable Human 💛
+
+Come to mommyyyy dear🔥💋
+I'm sooo luckyyyyyyyyyyy😘✨
+Happieee Bdaaaaayyy😽💫
+
+</div>
+
+<footer>
+Made with ❤️ by Agnes
+</footer>
+
+</div>
+
+<script>
+
+/* Floating hearts */
+
+for(let i=0;i<25;i++){
+let heart=document.createElement("div");
+heart.classList.add("heart");
+heart.innerHTML="❤️";
+heart.style.left=Math.random()*100+"%";
+heart.style.animationDuration=
+(8+Math.random()*10)+"s";
+heart.style.fontSize=
+(10+Math.random()*25)+"px";
+document.querySelector(".hearts").appendChild(heart);
+}
+
+const loveValues=[
+"100%",
+"1,000%",
+"1,000,000%",
+"Dangerously Attached%",
+"Unhealthy Levels of Missing Detected 😘%",
+"Error: Number too large to display ❤️‍🔥"
+];
+
+let loveIndex=0;
+
+function loveMeter(){
+const result=document.getElementById("loveResult");
+
+result.innerText=loveValues[loveIndex];
+result.classList.remove("pop");
+void result.offsetWidth;
+result.classList.add("pop");
+
+loveIndex=(loveIndex+1)%loveValues.length;
+}
+
+function openGift(){
+document.getElementById("giftMessage").innerHTML=
+`
+❤️ I wish I could be there to celebrate with you today, sit next to you,
+hold your hand, tighlyy hug youu 🫂 and spend the entire day distracting you from being productive ( like thaat dayy 😚 )
+
+<br><br>
+
+Until then, i don't know what to doo 😭, miss me more that you can't keep your hands off me when we meet💞
+Full consent : Approved iykyk ✅😌
+`;
+}
+
+const predictions=[
+"More dates together ❤️",
+"More inside jokes 😂",
+"More stolen kisses 😘",
+"More cuddles 🤗",
+"More reasons to fall for you ❤️",
+"More love ♾️",
+"Forever loading..."
+];
+
+function predictFuture(){
+let text=
+predictions[Math.floor(Math.random()*predictions.length)];
+
+let result=document.getElementById("futureResult");
+
+result.innerText=text;
+
+result.classList.remove("pop");
+void result.offsetWidth;
+result.classList.add("pop");
+}
+
+function unlockAchievement(){
+
+document.getElementById("achievement").style.display="block";
+
+for(let i=0;i<120;i++){
+
+let confetti=document.createElement("div");
+
+confetti.classList.add("confetti");
+
+confetti.style.left=Math.random()*100+"vw";
+
+confetti.style.background=
+`hsl(${Math.random()*360},100%,60%)`;
+
+document.body.appendChild(confetti);
+
+setTimeout(()=>{
+confetti.remove();
+},3000);
+}
+}
+</script>
+
+</body>
+</html>
